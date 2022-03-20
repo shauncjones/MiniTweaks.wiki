@@ -16,6 +16,10 @@ A simple block for compressing flint down, looks nice for building too.
 
 # Items
 ### Mini Coal & Mini Charcoal
+## Food
+### Fried Egg
+## Tools
+## Armor
 
 
 
