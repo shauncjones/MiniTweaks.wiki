@@ -30,6 +30,8 @@ A simple block for compressing flint down, looks nice for building too.
 
 ### Emerald Tools
 
+### Vanilla Additions
+
 ## Armor
 ### Emerald Armor
 
