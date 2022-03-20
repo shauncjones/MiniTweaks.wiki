@@ -18,8 +18,20 @@ A simple block for compressing flint down, looks nice for building too.
 ### Mini Coal & Mini Charcoal
 ## Food
 ### Fried Egg
+
+### Egg Sandwich
+
+### Scrambled Eggs 
+
 ## Tools
+###Flint Tools
+
+###Lapis Lazuli Tools
+
+###Emerald Tools
+
 ## Armor
+###Emerald Armor
 
 
 
