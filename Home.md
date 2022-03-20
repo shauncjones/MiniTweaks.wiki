@@ -1,6 +1,18 @@
 # MiniTweaks Wiki
 Simple tweaks for Minecraft
 
+# Blocks
+### Charcoal Block
+
+### Flint Block
+
+### Sugar Block
+
+### Ender Pearl Block
+
+### Glowing Glass
+
+
 <details>
 <summary>Blocks</summary>
 <br>
