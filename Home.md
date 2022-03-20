@@ -4,7 +4,7 @@ Simple tweaks for Minecraft
 <details>
 <summary>Blocks</summary>
 <br>
-This is how you dropdown.
+Charcoal Block | Flint Block | Sugar Block | Ender Pearl Block | Glowing Glass
 </details>
 <details>
 <summary>Items</summary>
