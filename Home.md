@@ -24,11 +24,11 @@ A simple block for compressing flint down, looks nice for building too.
 ### Scrambled Eggs 
 
 ## Tools
-###Flint Tools
+### Flint Tools
 
-###Lapis Lazuli Tools
+### Lapis Lazuli Tools
 
-###Emerald Tools
+### Emerald Tools
 
 ## Armor
 ###Emerald Armor
